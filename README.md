@@ -127,3 +127,7 @@ medusa -h 192.168.56.3 -U users_smb.txt -P pass_smb.txt -M smbnt -t 2 -T 50 | gr
 ```
 
 ![Invasão e login no servidor SMB](./images/attack_smb.png)
+
+## 4. Mitigação
+
+A adoção de senhas complexas e a configuração adequada dos serviços diminui a superfice de ataque. Essas medidas combinadas com 2FA, substituir as senhas utilizadas frequentemente são boas praticas que dificultam a vida do atacante.
